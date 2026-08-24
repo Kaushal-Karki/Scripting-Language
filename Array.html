@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Program</title>
+</head>
+<body>
+
+    <h2>Array Elements, Sum and Average</h2>
+
+    <div id="output"></div>
+
+    <script>
+
+        let numbers = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
+
+        let output = "<h3>Using for loop:</h3>";
+
+        // for loop
+        for(let i = 0; i < numbers.length; i++){
+            output += numbers[i] + " ";
+        }
+
+        output += "<h3>Using for...of loop:</h3>";
+
+        // for...of loop
+        for(let num of numbers){
+            output += num + " ";
+        }
+
+        output += "<h3>Using forEach():</h3>";
+
+        // forEach()
+        numbers.forEach(function(num){
+            output += num + " ";
+        });
+
+        // Sum Calculation
+        let sum = 0;
+
+        for(let num of numbers){
+            sum += num;
+        }
+
+        // Average Calculation
+        let average = sum / numbers.length;
+
+        output += "<h3>Results:</h3>";
+        output += "Sum = " + sum + "<br>";
+        output += "Average = " + average;
+
+        document.getElementById("output").innerHTML = output;
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Color Changer</title>
+</head>
+<body>
+
+    <h2>Button Click Counter</h2>
+
+    <button onclick="changeColor()">
+        Change Background Color
+    </button>
+
+    <h3 id="message">Button clicked 0 times</h3>
+
+    <script>
+
+        let count = 0;
+
+        function changeColor() {
+
+            count++;
+
+            // Generate random colors
+            let r = Math.floor(Math.random() * 256);
+            let g = Math.floor(Math.random() * 256);
+            let b = Math.floor(Math.random() * 256);
+
+            document.body.style.backgroundColor =
+                "rgb(" + r + "," + g + "," + b + ")";
+
+            document.getElementById("message").innerHTML =
+                "Button clicked " + count + " times";
+        }
+
+    </script>
+
+</body>
+</html>

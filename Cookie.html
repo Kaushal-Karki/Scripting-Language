@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Preferences with Cookies</title>
+</head>
+<body>
+
+    <h2>User Preferences</h2>
+
+    <label>Name:</label>
+    <input type="text" id="name"><br>
+
+    <label>Background Color:</label>
+    <input type="color" id="bgColor"><br>
+
+    <button onclick="savePreferences()">
+        Save Preferences
+    </button>
+
+    <button onclick="clearPreferences()">
+        Clear Preferences
+    </button>
+
+    <h3 id="welcome"></h3>
+
+    <script>
+
+        // Set Cookie
+        function setCookie(cname, cvalue, days){
+            let d = new Date();
+            d.setTime(d.getTime() + (days*24*60*60*1000));
+
+            let expires = "expires=" + d.toUTCString();
+
+            document.cookie =
+            cname + "=" + cvalue + ";" +
+            expires + ";path=/";
+        }
+
+        // Get Cookie
+        function getCookie(cname){
+
+            let name = cname + "=";
+            let decodedCookie =
+            decodeURIComponent(document.cookie);
+
+            let ca = decodedCookie.split(';');
+
+            for(let i=0;i<ca.length;i++){
+
+                let c = ca[i];
+
+                while(c.charAt(0)==' '){
+                    c = c.substring(1);
+                }
+
+                if(c.indexOf(name)==0){
+                    return c.substring(name.length,c.length);
+                }
+            }
+
+            return "";
+        }
+
+        // Save Preferences
+        function savePreferences(){
+
+            let userName =
+            document.getElementById("name").value;
+
+            let color =
+            document.getElementById("bgColor").value;
+
+            setCookie("username", userName, 30);
+            setCookie("bgcolor", color, 30);
+
+            applyPreferences();
+
+            Document.write("Preferences Saved!");
+        }
+
+        // Apply Preferences
+        function applyPreferences(){
+
+            let userName =
+            getCookie("username");
+
+            let color =
+            getCookie("bgcolor");
+
+            if(userName != ""){
+                document.getElementById("welcome").innerHTML =
+                "Welcome, " + userName + "!";
+            }
+
+            if(color != ""){
+                document.body.style.backgroundColor = color;
+            }
+        }
+
+        // Clear Cookies
+        function clearPreferences(){
+
+            document.cookie =
+            "username=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+
+            document.cookie =
+            "bgcolor=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+
+            location.reload();
+        }
+
+        // Load saved preferences automatically
+        window.onload = applyPreferences;
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Date, Math and String Methods</title>
+</head>
+<body>
+
+    <h2>Date, Math and String Methods</h2>
+
+    <button onclick="showData()">Show Result</button>
+    <br><br>
+
+    <label>Enter a String:</label>
+    <input type="text" id="str">
+
+    <div id="output"></div>
+
+    <script>
+
+        function showData() {
+
+            let output = "";
+
+            // Current Date and Time
+            let now = new Date();
+            output += "<h3>Current Date and Time</h3>";
+            output += now + "<br><br>";
+
+            // Math Object Methods
+            output += "<h3>Math Methods</h3>";
+
+            let randomNum = Math.floor(Math.random() * 100) + 1;
+            output += "Random Number: " + randomNum + "<br>";
+
+            output += "Square Root of 64: " + Math.sqrt(64) + "<br>";
+
+            output += "2 Power 5: " + Math.pow(2, 5) + "<br><br>";
+
+            // String Methods
+            let str = document.getElementById("str").value;
+
+            output += "<h3>String Methods</h3>";
+
+            output += "Original String: " + str + "<br>";
+            output += "Length: " + str.length + "<br>";
+            output += "Uppercase: " + str.toUpperCase() + "<br>";
+            output += "Lowercase: " + str.toLowerCase() + "<br>";
+
+            // Reverse String
+            let reverse = str.split("").reverse().join("");
+            output += "Reverse: " + reverse + "<br>";
+
+            document.getElementById("output").innerHTML = output;
+        }
+
+    </script>
+
+</body>
+</html>

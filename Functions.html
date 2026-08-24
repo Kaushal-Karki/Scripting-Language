@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Functions Example</title>
+</head>
+<body>
+
+    <h2>Square, Prime and Factorial</h2>
+
+    <label>Enter a Number:</label>
+    <input type="number" id="num">
+    <button onclick="calculate()">Calculate</button>
+
+    <h3 id="square"></h3>
+    <h3 id="prime"></h3>
+    <h3 id="factorial"></h3>
+
+    <script>
+
+        function findSquare(n){
+            return n * n;
+        }
+
+        function isPrime(n){
+            if(n < 2){
+                return false;
+            }
+
+            for(let i = 2; i <= Math.sqrt(n); i++){
+                if(n % i === 0){
+                    return false;
+                }
+            }
+
+            return true;
+        }
+
+        function findFactorial(n){
+            let fact = 1;
+
+            for(let i = 1; i <= n; i++){
+                fact *= i;
+            }
+
+            return fact;
+        }
+
+        function calculate(){
+
+            let num = parseInt(document.getElementById("num").value);
+
+            document.getElementById("square").innerHTML =
+                "Square = " + findSquare(num);
+
+            document.getElementById("prime").innerHTML =
+                isPrime(num) ? "Prime Number" : "Not Prime Number";
+
+            document.getElementById("factorial").innerHTML =
+                "Factorial = " + findFactorial(num);
+        }
+
+    </script>
+
+</body>
+</html>
