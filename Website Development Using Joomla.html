@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <jdoc:include type="head" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #164b78;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            margin-bottom: 8px;
+            font-size: 32px;
+        }
+
+        header p {
+            font-size: 16px;
+        }
+
+        nav {
+            background: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #4db8ff;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+            background: white;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            color: #164b78;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        section {
+            background: white;
+            margin: 20px 0;
+            padding: 40px 25px;
+            border-radius: 8px;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #164b78;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            flex: 1;
+            padding: 25px;
+            text-align: center;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            color: #164b78;
+            margin-bottom: 10px;
+        }
+
+        form {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #164b78;
+        }
+
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        button {
+            background: #164b78;
+            color: white;
+            padding: 12px 25px;
+            border: 0;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #0d3455;
+        }
+
+        .joomla-content {
+            line-height: 1.8;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        @media (max-width: 700px) {
+
+            .cards {
+                flex-direction: column;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .hero {
+                padding: 50px 20px;
+            }
+
+            .hero h2 {
+                font-size: 27px;
+            }
+
+            header h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+    <div class="container">
+
+        <h1>Local Community Organization</h1>
+
+        <p>
+            Serving People • Supporting Community • Building Future
+        </p>
+
+    </div>
+</header>
+
+<nav>
+
+    <jdoc:include type="modules" name="menu" style="none" />
+
+</nav>
+
+
+<!-- =========================
+     MAIN CONTENT
+========================= -->
+
+<main class="container">
+
+
+    <!-- HERO -->
+
+    <div class="hero">
+
+        <h2>
+            Welcome to Our Organization
+        </h2>
+
+        <p>
+            We work for the development and welfare of our local community
+            through different services and programs.
+        </p>
+
+    </div>
+
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <h2>
+            About Us
+        </h2>
+
+        <p>
+            Our organization is a local community organization dedicated
+            to providing social, educational and development services.
+            We aim to create a better and stronger community.
+        </p>
+
+    </section>
+
+
+    <!-- SERVICES -->
+
+    <section id="services">
+
+        <h2>
+            Our Services
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>
+                    Community Service
+                </h3>
+
+                <p>
+                    We provide different services and support
+                    to local people.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    Education
+                </h3>
+
+                <p>
+                    We organize educational and skill development
+                    programs.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    Social Support
+                </h3>
+
+                <p>
+                    We conduct awareness and social development
+                    activities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROGRAMS -->
+
+    <section id="programs">
+
+        <h2>
+            Our Programs
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>
+                    Training Program
+                </h3>
+
+                <p>
+                    Skill development and training for local people.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    Awareness Program
+                </h3>
+
+                <p>
+                    Community awareness and social campaigns.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    Youth Program
+                </h3>
+
+                <p>
+                    Youth development and leadership activities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2>
+            Contact Us
+        </h2>
+
+        <form method="post" action="">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Enter Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Enter Your Email"
+                required
+            >
+
+            <input
+                type="text"
+                name="phone"
+                placeholder="Enter Phone Number"
+                required
+            >
+
+            <textarea
+                name="message"
+                placeholder="Enter Your Message"
+                required
+            ></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+        <br>
+
+        <!-- Joomla Contact Module -->
+
+        <jdoc:include
+            type="modules"
+            name="contact"
+            style="none"
+        />
+
+    </section>
+
+
+    <!-- JOOMLA CONTENT -->
+
+    <section>
+
+        <h2>
+            Joomla Content Management
+        </h2>
+
+        <div class="joomla-content">
+
+            <p>
+                Website content can be created, modified and deleted
+                through the Joomla Administrator Panel.
+            </p>
+
+            <br>
+
+            <!-- Joomla Component -->
+
+            <jdoc:include type="component" />
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+
+<footer>
+
+    <p>
+        &copy;
+        <span id="current-year"></span>
+        Local Community Organization
+    </p>
+
+    <p>
+        Developed Using Joomla CMS
+    </p>
+
+</footer>
+
+
+<script>
+
+    // Automatically display the current year
+    document.getElementById("current-year").textContent =
+        new Date().getFullYear();
+
+
+    // Smooth scrolling for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+
+        link.addEventListener("click", function(event) {
+
+            const target = document.querySelector(
+                this.getAttribute("href")
+            );
+
+            if (target) {
+
+                event.preventDefault();
+
+                target.scrollIntoView({
+                    behavior: "smooth"
+                });
+
+            }
+
+        });
+
+    });
+
+</script>
+
+</body>
+</html>
