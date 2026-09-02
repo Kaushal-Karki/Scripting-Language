@@ -1,8 +1,4 @@
 <?php
-/* =========================
-   DATABASE CONNECTION
-   ========================= */
-
 $host = "localhost";
 $user = "root";
 $password = "";
@@ -62,10 +58,6 @@ foreach ($sampleData as $student) {
     $stmt->close();
 }
 
-
-/* =========================
-   AJAX SEARCH
-   ========================= */
 
 if (isset($_GET["ajax"])) {
 
